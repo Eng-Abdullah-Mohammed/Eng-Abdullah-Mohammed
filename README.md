@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hi there, I'm Abdullah</h1>
+<h1 align="center"> Abdullah Mohammed</h1>
 <p align="center">
   A Computer Science & Information Systems student passionate about building scalable, real-world software solutions.
 </p>
