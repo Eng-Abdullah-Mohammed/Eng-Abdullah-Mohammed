@@ -1,97 +1,184 @@
-<h1 align="center"> Abdullah Mohammed</h1>
+
+<h1 align="center">👋 Hi, I'm Abdullah Mohammed</h1>
+
+<h3 align="center">
+  Computer Science Student | Software Developer | AI Enthusiast
+</h3>
+
 <p align="center">
-  A Computer Science & Information Systems student passionate about building scalable, real-world software solutions.
+  Building intelligent applications, scalable backend systems,
+  and practical software solutions.
 </p>
 
-I enjoy working across **Backend Development**, **Mobile Development**, **Databases**, and **Artificial Intelligence**, while continuously learning and exploring modern technologies.
+<p align="center">
+  <a href="https://github.com/Eng-Abdullah-Mohammed">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
+  </a>
+  <img src="https://img.shields.io/badge/Software-Development-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Artificial-Intelligence-purple?style=for-the-badge" />
+</p>
 
 ---
 
-## 🚀 Current Focus
-* 🐍 **Python & FastAPI** — Building scalable backend services and RESTful APIs
-* 📱 **Flutter Development** — Crafting cross-platform mobile applications
-* 🤖 **AI & LLM Integrations** — Integrating Gemini API and ML models into apps
-* 🌱 **Currently Learning:** Advanced FastAPI, Docker, Deep Learning & System Architecture
+## 🚀 About Me
+
+I'm a Computer Science student passionate about software engineering, application development, databases, and artificial intelligence.
+
+I enjoy transforming ideas into practical applications and solving real-world problems through technology.
+
+- 💻 Interested in Backend & Frontend Development.
+- 📱 Building cross-platform applications with Flutter.
+- 🌐 Developing modern web applications.
+- 🐍 Building backend services using Python and FastAPI.
+- 🤖 Exploring Artificial Intelligence and LLM integrations.
+- 🗄️ Designing relational databases and efficient data models.
+- 🌱 Continuously learning modern software engineering technologies.
 
 ---
 
-## 💻 Tech Stack
+## 🛠️ Technical Skills
 
-**Languages**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+### 💻 Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,dart,html,css,js,php&perline=8" />
 </p>
 
-**Backend & Mobile**
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+### 🌐 Frontend Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react&perline=8" />
 </p>
 
-**AI & Machine Learning**
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Responsive Web Design
+- Interactive User Interfaces
+
+### ⚙️ Backend Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,php,laravel&perline=8" />
+</p>
+
+- Python
+- FastAPI
+- PHP
+- Laravel
+- RESTful API Development
+- API Integration
+- Authentication & Authorization
+- Backend Architecture
+
+### 📱 Mobile Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&perline=8" />
+</p>
+
+- Flutter & Dart
+- Cross-Platform Development
+- Native Android Development
+- Java & XML
+- SQLite Integration
+- State Management with Provider
+- Responsive UI Design
+
+### 🗄️ Databases & Data Modeling
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&perline=8" />
+</p>
+
+- PostgreSQL
+- MySQL
+- SQLite
+- Relational Database Design
+- Entity Relationship Diagrams (ERD)
+- Primary Keys & Foreign Keys
+- Database Normalization
+- SQL Queries
+
+### 🤖 Artificial Intelligence & Machine Learning
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn&perline=8" />
   <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=google&logoColor=white" />
 </p>
 
-**Tools & Environments**
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+- Generative AI Integration
+- Gemini API
+- Large Language Models (LLMs)
+- AI-Powered Applications
+- Machine Learning Fundamentals
+- Deep Learning (Learning)
+- AI-Assisted Document Processing
+
+### 🔧 Tools & Development Environment
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,androidstudio,docker,linux&perline=8" />
 </p>
+
+- Git & GitHub
+- Visual Studio Code
+- Android Studio
+- Flutter SDK
+- Docker
+- Linux
+
+### 📚 Other Technical Skills
+
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms
+- Software Engineering Principles
+- System Analysis & Design
+- Computer Graphics (C++ / BGI)
+- PDF & Document Processing with Python
+- Problem Solving & Logical Thinking
 
 ---
 
-## 📊 GitHub Stats
+## 🎯 Current Learning Goals
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Eng-Abdullah-Mohammed&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eng-Abdullah-Mohammed&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Eng-Abdullah-Mohammed&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
-</p>
-
----
-
-## 🚀 Featured Projects
-* 🤖 **AI Programming Assistant** — Domain-restricted C++ & coding chatbot built with FastAPI and Gemini API
-* 📱 **Cross-Platform AI Chat App** — Flutter mobile application connected to a Python/FastAPI backend
-* 📓 **Android Task Notebook** — Native task management mobile application built with Java & XML
-* 🕰 **Analog & Digital Clock** — Graphical clock application developed in C++ using BGI graphics
-
----
-
-## 🎯 Goals
-- [x] Build and publish full-stack & mobile applications on GitHub
-- [ ] Master production-ready backend architectures with FastAPI & Docker
-- [ ] Build impactful AI & Computer Vision solutions for real-world problems
-- [ ] Contribute to open-source projects
+- [ ] Master Advanced Python & FastAPI.
+- [ ] Build production-ready RESTful APIs.
+- [ ] Improve Flutter architecture and application performance.
+- [ ] Deepen knowledge of PostgreSQL and database optimization.
+- [ ] Learn Docker and deployment workflows.
+- [ ] Explore Machine Learning and Deep Learning.
+- [ ] Improve Frontend Development with React.
+- [ ] Develop AI-powered educational applications.
+- [ ] Contribute to open-source projects.
 
 ---
 
 ## 🌍 Connect With Me
-<p>
+
+<p align="left">
   <a href="https://github.com/Eng-Abdullah-Mohammed">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+
   <a href="mailto:abdullahmohammed33580@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
 ---
 
-## ☕ Fun Facts
-* 💡 I enjoy solving real-world community and academic problems through software.
-* 📚 I believe continuous learning is the key to growth.
-* 🤖 Passionate about Artificial Intelligence and smart systems.
+## 💡 My Philosophy
+
+<p align="center">
+  <i>
+    "Great software is not just about writing code;
+    it's about solving problems, creating value,
+    and continuously improving."
+  </i>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
